@@ -45,3 +45,4 @@ footer{padding:36px 0 50px;color:var(--muted);font-size:.9rem;border-top:1px sol
 @media (max-width:900px){.hero-grid,.split,.download{grid-template-columns:1fr}.grid,.gallery{grid-template-columns:1fr 1fr}.nav{display:none}.hero{padding-top:36px}.download{padding:28px}}
 @media (max-width:560px){.grid,.gallery{grid-template-columns:1fr}.phones .phone:nth-child(2){display:none}.phones .phone:first-child{transform:none}.btn{width:100%;justify-content:center}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.download .reinstall{margin:18px 0 0;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.14);font-size:.93rem;color:#fff}
