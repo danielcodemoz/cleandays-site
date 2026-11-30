@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-MZ" data-theme="light" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CleanDays — dias limpos, com alguém a teu lado</title>
+<meta name="description" content="CleanDays ajuda-te a contar os dias limpos de cada desafio — tabaco, álcool, sites adultos ou outro — com check-in diário, modo de vontade, progresso e um aliado à tua escolha. App Android em português e inglês.">
+<meta name="author" content="Daniel Marcos">
+<meta name="theme-color" content="#f7f6fc">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://cleandays.danielpro.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanDays">
+<meta property="og:locale" content="pt_MZ">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://cleandays.danielpro.dev/">
+<meta property="og:title" content="CleanDays — dias limpos, com alguém a teu lado">
+<meta property="og:description" content="Conta os dias limpos de cada desafio, com check-in diário, modo de vontade, progresso e um aliado. Android, PT/EN.">
+<meta property="og:image" content="https://cleandays.danielpro.dev/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CleanDays","applicationCategory":"HealthApplication","operatingSystem":"Android 7.0+","inLanguage":["pt","en"],"url":"https://cleandays.danielpro.dev/","downloadUrl":"https://cleandays.danielpro.dev/downloads/CleanDays.apk","image":"https://cleandays.danielpro.dev/assets/og.jpg","author":{"@type":"Person","name":"Daniel Marcos","url":"https://danielpro.dev"}}
+</script>
+<script>
+(function(){var r=document.documentElement,t=null,l=null;r.classList.add("js");
+try{var q=new URLSearchParams(location.search);t=q.get("theme")||localStorage.getItem("cleandays-theme");l=q.get("lang")||localStorage.getItem("cleandays-lang");}catch(e){}
+if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+if(l!=="en"&&l!=="pt")l=(navigator.language||"pt").slice(0,2)==="en"?"en":"pt";
+r.setAttribute("data-theme",t);r.setAttribute("data-lang",l);})();
+</script>
+</head>
+<body>
+<a class="skip" href="#conteudo"><span class="pt" lang="pt-MZ">Saltar para o conteúdo</span><span class="en" lang="en">Skip to content</span></a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#topo"><img src="assets/icon-64.png" width="34" height="34" alt=""><span>CleanDays</span></a>
+    <nav class="nav" aria-label="Secções">
+      <a href="#funcionalidades"><span class="pt" lang="pt-MZ">Funcionalidades</span><span class="en" lang="en">Features</span></a>
+      <a href="#ecras"><span class="pt" lang="pt-MZ">Ecrãs</span><span class="en" lang="en">Screens</span></a>
+      <a href="#privacidade"><span class="pt" lang="pt-MZ">Privacidade</span><span class="en" lang="en">Privacy</span></a>
+      <a href="#descarregar"><span class="pt" lang="pt-MZ">Descarregar</span><span class="en" lang="en">Download</span></a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="pt" lang="pt-MZ" aria-pressed="true">PT</button>
+        <button type="button" data-set-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="icon-btn" id="theme-btn">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M16 3.2A8.2 8.2 0 1 0 20.8 14 6.4 6.4 0 0 1 16 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.8v2.2M12 19v2.2M2.8 12h2.2M19 12h2.2M5.5 5.5l1.5 1.5M17 17l1.5 1.5M5.5 18.5 7 17M17 7l1.5-1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span class="sr-only"><span class="pt" lang="pt-MZ">Mudar o tema</span><span class="en" lang="en">Toggle theme</span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="conteudo" tabindex="-1">
+  <section class="hero" id="topo">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="pt" lang="pt-MZ">App Android · Português e inglês</span><span class="en" lang="en">Android app · Portuguese and English</span></p>
+        <h1><span class="pt" lang="pt-MZ">Dias limpos, com alguém <em>a teu lado</em>.</span><span class="en" lang="en">Clean days, with someone <em>beside you</em>.</span></h1>
+        <p class="intro"><span class="pt" lang="pt-MZ">O CleanDays ajuda-te a largar um hábito um dia de cada vez: contas os dias limpos de cada desafio, fazes um check-in por dia e tens ferramentas à mão quando a vontade aperta. Se quiseres, convidas uma pessoa de confiança para te acompanhar.</span><span class="en" lang="en">CleanDays helps you quit a habit one day at a time: count the clean days in each challenge, check in once a day and keep tools at hand when an urge hits. If you want, invite one trusted person to walk with you.</span></p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/downloads/CleanDays.apk" download><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pt" lang="pt-MZ">Descarregar para Android</span><span class="en" lang="en">Download for Android</span></a>
+          <a class="btn btn-ghost" href="#funcionalidades"><span class="pt" lang="pt-MZ">Ver funcionalidades</span><span class="en" lang="en">See features</span></a>
+        </div>
+        <p class="cta-note"><span class="pt" lang="pt-MZ">Ficheiro APK · cerca de 22 MB · Android 7.0 ou mais recente</span><span class="en" lang="en">APK file · about 22 MB · Android 7.0 or newer</span></p>
+        <ul class="pills"><li>Android</li><li><span class="pt" lang="pt-MZ">Português e inglês</span><span class="en" lang="en">Portuguese and English</span></li><li><span class="pt" lang="pt-MZ">Tema claro e escuro</span><span class="en" lang="en">Light and dark theme</span></li><li><span class="pt" lang="pt-MZ">Bloqueio com PIN</span><span class="en" lang="en">PIN lock</span></li></ul>
+      </div>
+      <figure>
+        <div class="phones">
+          <div class="phone"><img src="assets/shots/inicio.webp" width="780" height="1688" alt="Ecrã inicial do CleanDays: dias limpos de cada desafio e botões de check-in e «Estou com vontade»."></div>
+          <div class="phone"><img src="assets/shots/checkin.webp" width="780" height="1688" alt="Check-in diário do CleanDays com três respostas."></div>
+        </div>
+        <figcaption><span class="pt" lang="pt-MZ">Ecrãs reais da app, com uma conta de teste.</span><span class="en" lang="en">Real app screens, using a test account.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="funcionalidades">
+    <div class="wrap">
+      <p class="eyebrow"><span class="pt" lang="pt-MZ">O que a app faz</span><span class="en" lang="en">What the app does</span></p>
+      <h2><span class="pt" lang="pt-MZ">Um dia de cada vez, com o que precisas à mão.</span><span class="en" lang="en">One day at a time, with what you need at hand.</span></h2>
+      <p class="lede"><span class="pt" lang="pt-MZ">Sem gráficos complicados e sem culpa. Se houver uma recaída, registas, a contagem recomeça e o histórico fica guardado.</span><span class="en" lang="en">No complicated charts and no guilt. If you relapse, you record it, the count starts again and your history is kept.</span></p>
+      <ul class="grid">
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3><span class="pt" lang="pt-MZ">Vários desafios</span><span class="en" lang="en">Several challenges</span></h3><p><span class="pt" lang="pt-MZ">Tabaco, álcool, sites adultos ou um objetivo teu. Cada desafio tem a sua contagem de dias limpos e o seu melhor recorde.</span><span class="en" lang="en">Smoking, alcohol, adult sites or a goal of your own. Each challenge keeps its own clean-day count and best streak.</span></p></li>
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12.3l2.6 2.6L16 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3><span class="pt" lang="pt-MZ">Check-in diário</span><span class="en" lang="en">Daily check-in</span></h3><p><span class="pt" lang="pt-MZ">Uma pergunta por dia: continuaste limpo? Podes juntar o humor, a intensidade da vontade e o que a provocou.</span><span class="en" lang="en">One question a day: did you stay clean? Add your mood, how strong the urge was and what triggered it.</span></p></li>
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14zm0 0 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3><span class="pt" lang="pt-MZ">Modo «Estou com vontade»</span><span class="en" lang="en">“I have an urge” mode</span></h3><p><span class="pt" lang="pt-MZ">Quando a vontade aperta: respiração guiada, as tuas razões, escrever o que sentes, ideias para te distraíres e pedir apoio ao aliado.</span><span class="en" lang="en">When an urge hits: guided breathing, your own reasons, writing it down, ideas to distract yourself and asking your ally for support.</span></p></li>
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 19h16M7 16v-4m5 4V8m5 8v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3><span class="pt" lang="pt-MZ">Progresso e calendário</span><span class="en" lang="en">Progress and calendar</span></h3><p><span class="pt" lang="pt-MZ">Resumo da sequência atual e da maior, calendário de 7, 30 ou 90 dias e comparação semanal com base no que registaste.</span><span class="en" lang="en">Current and best streak, a 7, 30 or 90-day calendar and a weekly comparison based on what you recorded.</span></p></li>
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></div><h3><span class="pt" lang="pt-MZ">Marcos</span><span class="en" lang="en">Milestones</span></h3><p><span class="pt" lang="pt-MZ">A app assinala os marcos pelo caminho, como 7, 30 ou 90 dias, e deixa-te escrever uma reflexão e partilhá-los.</span><span class="en" lang="en">The app marks milestones along the way, such as 7, 30 or 90 days, and lets you write a reflection and share them.</span></p></li>
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="9" cy="9" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.5" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6M14.5 15c2.6-.4 5 .9 5.8 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3><span class="pt" lang="pt-MZ">Um aliado, à tua escolha</span><span class="en" lang="en">One ally, your choice</span></h3><p><span class="pt" lang="pt-MZ">Convida uma pessoa de confiança com um código. Escolhes o que ela vê e podes pedir-lhe apoio num momento difícil.</span><span class="en" lang="en">Invite one trusted person with a code. You choose what they see, and you can ask them for support in a hard moment.</span></p></li>
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><h3><span class="pt" lang="pt-MZ">Bloqueio da app</span><span class="en" lang="en">App lock</span></h3><p><span class="pt" lang="pt-MZ">Protege a app com um PIN e, se o telemóvel permitir, com a impressão digital.</span><span class="en" lang="en">Protect the app with a PIN and, where your phone supports it, your fingerprint.</span></p></li>
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 15V4m0 0-4 4m4-4 4 4M5 14v4.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3><span class="pt" lang="pt-MZ">Os teus dados</span><span class="en" lang="en">Your data</span></h3><p><span class="pt" lang="pt-MZ">Exporta tudo em JSON quando quiseres, ou elimina a conta e os dados a partir das Definições.</span><span class="en" lang="en">Export everything as JSON whenever you want, or delete your account and data from Settings.</span></p></li>
+        <li class="card"><div class="icon-tile"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 12h17M12 3.5c2.5 2.5 3.5 5.5 3.5 8.5s-1 6-3.5 8.5c-2.5-2.5-3.5-5.5-3.5-8.5s1-6 3.5-8.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div><h3><span class="pt" lang="pt-MZ">Português e inglês</span><span class="en" lang="en">Portuguese and English</span></h3><p><span class="pt" lang="pt-MZ">A app inteira em português e em inglês, com tema claro e escuro.</span><span class="en" lang="en">The whole app in Portuguese and English, with light and dark themes.</span></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt" id="ecras">
+    <div class="wrap">
+      <p class="eyebrow"><span class="pt" lang="pt-MZ">Ecrãs</span><span class="en" lang="en">Screens</span></p>
+      <h2><span class="pt" lang="pt-MZ">Assim é o CleanDays no telemóvel.</span><span class="en" lang="en">This is CleanDays on your phone.</span></h2>
+      <p class="lede"><span class="pt" lang="pt-MZ">Capturas da app em tema escuro, com dados de teste.</span><span class="en" lang="en">Screenshots of the app in the dark theme, with test data.</span></p>
+      <div class="gallery">
+        <figure><div class="phone"><img src="assets/shots/inicio.webp" width="780" height="1688" loading="lazy" alt="Início — Os teus desafios e os dias limpos de cada um."></div><h3><span class="pt" lang="pt-MZ">Início</span><span class="en" lang="en">Home</span></h3><p><span class="pt" lang="pt-MZ">Os teus desafios e os dias limpos de cada um.</span><span class="en" lang="en">Your challenges and the clean days in each.</span></p></figure>
+        <figure><div class="phone"><img src="assets/shots/checkin.webp" width="780" height="1688" loading="lazy" alt="Check-in — Três respostas possíveis, sem julgamentos."></div><h3><span class="pt" lang="pt-MZ">Check-in</span><span class="en" lang="en">Check-in</span></h3><p><span class="pt" lang="pt-MZ">Três respostas possíveis, sem julgamentos.</span><span class="en" lang="en">Three possible answers, no judgement.</span></p></figure>
+        <figure><div class="phone"><img src="assets/shots/vontade.webp" width="780" height="1688" loading="lazy" alt="Estou com vontade — Primeiro, quão forte é a vontade. Depois, as ferramentas."></div><h3><span class="pt" lang="pt-MZ">Estou com vontade</span><span class="en" lang="en">I have an urge</span></h3><p><span class="pt" lang="pt-MZ">Primeiro, quão forte é a vontade. Depois, as ferramentas.</span><span class="en" lang="en">First, how strong the urge is. Then, the tools.</span></p></figure>
+        <figure><div class="phone"><img src="assets/shots/progresso.webp" width="780" height="1688" loading="lazy" alt="Progresso — Sequências, check-ins e progresso semanal."></div><h3><span class="pt" lang="pt-MZ">Progresso</span><span class="en" lang="en">Progress</span></h3><p><span class="pt" lang="pt-MZ">Sequências, check-ins e progresso semanal.</span><span class="en" lang="en">Streaks, check-ins and weekly progress.</span></p></figure>
+        <figure><div class="phone"><img src="assets/shots/marco.webp" width="780" height="1688" loading="lazy" alt="Marco alcançado — Cada marco tem o seu momento."></div><h3><span class="pt" lang="pt-MZ">Marco alcançado</span><span class="en" lang="en">Milestone reached</span></h3><p><span class="pt" lang="pt-MZ">Cada marco tem o seu momento.</span><span class="en" lang="en">Every milestone gets its moment.</span></p></figure>
+        <figure><div class="phone"><img src="assets/shots/aliado.webp" width="780" height="1688" loading="lazy" alt="Aliado — Partilha o progresso com uma pessoa de confiança."></div><h3><span class="pt" lang="pt-MZ">Aliado</span><span class="en" lang="en">Ally</span></h3><p><span class="pt" lang="pt-MZ">Partilha o progresso com uma pessoa de confiança.</span><span class="en" lang="en">Share progress with one person you trust.</span></p></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="privacidade">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow"><span class="pt" lang="pt-MZ">Privacidade</span><span class="en" lang="en">Privacy</span></p>
+        <h2><span class="pt" lang="pt-MZ">O teu progresso é teu.</span><span class="en" lang="en">Your progress is yours.</span></h2>
+        <p class="lede"><span class="pt" lang="pt-MZ">O CleanDays trata de assuntos pessoais. Por isso, és tu que decides o que fica protegido e o que partilhas.</span><span class="en" lang="en">CleanDays deals with personal matters. That is why you decide what stays protected and what you share.</span></p>
+      </div>
+      <ul class="checks">
+        <li><span class="pt" lang="pt-MZ">A app pode ficar bloqueada com um PIN e, se o telemóvel permitir, com a impressão digital.</span><span class="en" lang="en">The app can be locked with a PIN and, where your phone supports it, your fingerprint.</span></li>
+        <li><span class="pt" lang="pt-MZ">O aliado só vê o que escolheres partilhar, e a ligação pode ser desfeita a qualquer momento.</span><span class="en" lang="en">Your ally only sees what you choose to share, and the link can be ended at any time.</span></li>
+        <li><span class="pt" lang="pt-MZ">Os dados ficam numa conta tua, protegida por regras de acesso no servidor.</span><span class="en" lang="en">Your data lives in your own account, protected by server-side access rules.</span></li>
+        <li><span class="pt" lang="pt-MZ">Exportas os teus dados em JSON ou eliminas a conta a partir das Definições.</span><span class="en" lang="en">Export your data as JSON or delete your account from Settings.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="descarregar">
+    <div class="wrap">
+      <div class="download">
+        <div>
+          <h2><span class="pt" lang="pt-MZ">Descarregar o CleanDays</span><span class="en" lang="en">Download CleanDays</span></h2>
+          <p><span class="pt" lang="pt-MZ">Para Android 7.0 ou mais recente. A instalação é feita a partir do ficheiro APK.</span><span class="en" lang="en">For Android 7.0 or newer. You install it from the APK file.</span></p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="/downloads/CleanDays.apk" download><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pt" lang="pt-MZ">CleanDays.apk (64 bits)</span><span class="en" lang="en">CleanDays.apk (64-bit)</span></a>
+            <a class="btn btn-ghost" href="/downloads/CleanDays-armeabi-v7a.apk" download><span class="pt" lang="pt-MZ">Telemóveis antigos (32 bits)</span><span class="en" lang="en">Older phones (32-bit)</span></a>
+          </div>
+        </div>
+        <div>
+          <ol>
+            <li><span class="pt" lang="pt-MZ">Descarrega o ficheiro no telemóvel.</span><span class="en" lang="en">Download the file on your phone.</span></li>
+            <li><span class="pt" lang="pt-MZ">Abre-o. Se o Android pedir, autoriza a instalação a partir desta origem.</span><span class="en" lang="en">Open it. If Android asks, allow installs from this source.</span></li>
+            <li><span class="pt" lang="pt-MZ">Toca em Instalar e abre o CleanDays.</span><span class="en" lang="en">Tap Install and open CleanDays.</span></li>
+            <li><span class="pt" lang="pt-MZ">Cria a tua conta e o primeiro desafio.</span><span class="en" lang="en">Create your account and your first challenge.</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <p class="eyebrow">FAQ</p>
+      <h2><span class="pt" lang="pt-MZ">Perguntas frequentes</span><span class="en" lang="en">Frequently asked questions</span></h2>
+      <details><summary><span class="pt" lang="pt-MZ">É para iPhone?</span><span class="en" lang="en">Is it for iPhone?</span></summary><p><span class="pt" lang="pt-MZ">Por agora o CleanDays é só para Android (7.0 ou mais recente). O ficheiro é instalado fora da Play Store.</span><span class="en" lang="en">For now CleanDays is Android only (7.0 or newer). The file is installed outside the Play Store.</span></p></details>
+      <details><summary><span class="pt" lang="pt-MZ">Porque é que o Android pede autorização para instalar?</span><span class="en" lang="en">Why does Android ask for permission to install?</span></summary><p><span class="pt" lang="pt-MZ">Como a app não vem da Play Store, o Android pede que autorizes o navegador ou o gestor de ficheiros a instalar apps. Só precisas de o fazer uma vez.</span><span class="en" lang="en">Because the app does not come from the Play Store, Android asks you to allow your browser or file manager to install apps. You only need to do this once.</span></p></details>
+      <details><summary><span class="pt" lang="pt-MZ">Preciso de conta?</span><span class="en" lang="en">Do I need an account?</span></summary><p><span class="pt" lang="pt-MZ">Sim. Crias uma conta com o teu email para guardar os desafios e o histórico e para poderes ligar-te a um aliado.</span><span class="en" lang="en">Yes. You create an account with your email to keep your challenges and history, and so you can link with an ally.</span></p></details>
+      <details><summary><span class="pt" lang="pt-MZ">O meu aliado vê tudo?</span><span class="en" lang="en">Does my ally see everything?</span></summary><p><span class="pt" lang="pt-MZ">Não. Nas definições de privacidade do aliado escolhes o que partilhas, e podes desligar a ligação quando quiseres.</span><span class="en" lang="en">No. In the ally privacy settings you choose what you share, and you can end the link at any time.</span></p></details>
+      <details><summary><span class="pt" lang="pt-MZ">Qual ficheiro devo descarregar?</span><span class="en" lang="en">Which file should I download?</span></summary><p><span class="pt" lang="pt-MZ">O CleanDays.apk serve para a maioria dos telemóveis atuais (64 bits). Se o teu telemóvel for antigo e a instalação falhar, usa a versão de 32 bits.</span><span class="en" lang="en">CleanDays.apk works on most current phones (64-bit). If your phone is old and the install fails, use the 32-bit version.</span></p></details>
+      <p class="note"><span class="pt" lang="pt-MZ">O CleanDays é uma ferramenta de apoio e não substitui ajuda médica ou psicológica. Se estiveres em perigo, contacta os serviços de emergência ou um profissional de saúde.</span><span class="en" lang="en">CleanDays is a support tool and does not replace medical or psychological help. If you are in danger, contact emergency services or a health professional.</span></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> CleanDays · <span class="pt" lang="pt-MZ">Feito por</span><span class="en" lang="en">Made by</span> <a href="https://danielpro.dev">Daniel Marcos</a></span>
+    <span><a href="#topo"><span class="pt" lang="pt-MZ">Voltar ao topo</span><span class="en" lang="en">Back to top</span></a></span>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
